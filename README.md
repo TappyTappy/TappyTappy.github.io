@@ -20,3 +20,6 @@ Official guidance: https://docs.github.com/en/pages/getting-started-with-github-
 
 ## Preview locally
 Open index.html in a browser or run `python -m http.server 8000` in this directory and visit http://localhost:8000.
+
+## Data Reporting & Storytelling
+New public briefs live under `stories/`. SCAN-B figures are original aggregate charts; economic evaluation charts are redrawn from the explicitly attributed published study. Case competition and CSCC use explanatory workflows, not unauthorized numbers or internal documents. Household resilience is planned and includes an unexecuted starter notebook. Verify findings, permissions and notebook outputs before describing that project as complete.
