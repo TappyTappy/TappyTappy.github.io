@@ -1,0 +1,8 @@
+chart,group,estimate,lower_ci,upper_ci,unit
+hazard_ratio,Unadjusted,1.08,0.96,1.20,HR_per_SD
+hazard_ratio,Age and subtype,0.91,0.82,1.01,HR_per_SD
+hazard_ratio,Age size and subtype,0.88,0.80,0.98,HR_per_SD
+subtype,Basal-like lower ECPA,6.2,,,percent
+subtype,Basal-like higher ECPA,14.0,,,percent
+subtype,Luminal B lower ECPA,15.2,,,percent
+subtype,Luminal B higher ECPA,29.4,,,percent
